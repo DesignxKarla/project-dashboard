@@ -1,0 +1,53 @@
+.toolbar {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+  padding: 6px;
+  display: flex;
+  gap: 2px;
+  align-items: center;
+  z-index: 100;
+}
+
+.tool {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: var(--text-secondary);
+  transition: background var(--transition), color var(--transition);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.tool:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.active {
+  background: var(--text-primary);
+  color: var(--bg);
+}
+
+.active:hover {
+  background: var(--text-primary);
+  color: var(--bg);
+}
+
+.label {
+  user-select: none;
+}
+
+.divider {
+  width: 1px;
+  height: 22px;
+  background: var(--border);
+  margin: 0 4px;
+}

@@ -1,7 +1,7 @@
-import { Dashboard } from './components/Dashboard';
+import { Canvas } from './components/Canvas';
 
 function App() {
-  return <Dashboard />;
+  return <Canvas />;
 }
 
 export default App;

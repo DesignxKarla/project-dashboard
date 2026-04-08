@@ -1,0 +1,58 @@
+.annotation {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-sm);
+  cursor: grab;
+  font-size: 12px;
+  color: var(--text-primary);
+  white-space: nowrap;
+  transition: border-color var(--transition);
+}
+
+.annotation:active {
+  cursor: grabbing;
+}
+
+.annotation:hover {
+  border-color: var(--text-primary);
+}
+
+.selected {
+  border-color: var(--text-primary);
+  border-style: solid;
+}
+
+.text {
+  user-select: none;
+}
+
+.input {
+  border: none;
+  background: transparent;
+  padding: 0;
+  font-size: 12px;
+  min-width: 80px;
+}
+
+.input:focus {
+  border: none;
+}
+
+.deleteBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  color: var(--text-tertiary);
+}
+
+.deleteBtn:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
